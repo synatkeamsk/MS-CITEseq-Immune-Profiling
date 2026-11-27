@@ -1,0 +1,8 @@
+data/CITEseq_Data/
+data/processed/
+
+*.rds
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
