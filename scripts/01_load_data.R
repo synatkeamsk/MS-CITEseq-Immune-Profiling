@@ -1,5 +1,7 @@
-require(tidyverse)
-require(Seurat)
+library(tidyverse)
+library(Seurat)
+library(dplyr)
+library(stringr)
 install.packages(
   "hdf5r",
   repos = "https://cloud.r-project.org",
@@ -54,16 +56,85 @@ test <- Read10X_h5(files[1])
 
 names(test)
 
+#' analysis 
+metadata <- read.csv(
+  "metadata/sample_metadata.csv",
+  stringsAsFactors = FALSE
+)
 
+data_dir <- "data/CITEseq_Data"
 
+files <- list.files(
+  path = data_dir,
+  pattern = "\\.h5$",
+  full.names = TRUE
+)
 
+sample_list <- list()
 
+for(file in files){
+  
+  sample_name <- basename(file)
+  
+  sample_name <- sub(
+    "_filtered_feature_bc_matrix.h5",
+    "",
+    sample_name
+  )
+  
+  data <- Read10X_h5(file)
+  
+  obj <- CreateSeuratObject(
+    counts = data$`Gene Expression`,
+    project = sample_name
+  )
+  
+  obj[["ADT"]] <- CreateAssayObject(
+    counts = data$`Antibody Capture`
+  )
+  
+  obj$sample <- sample_name
+  
+  obj$condition <- ifelse(
+    grepl("^Healthy", sample_name),
+    "Healthy",
+    "MS"
+  )
+  
+  sample_list[[sample_name]] <- obj
+  
+  cat(
+    "Loaded:",
+    sample_name,
+    "\n"
+  )
+}
+length(sample_list)
 
+#'check metadata
+table(
+  sapply(
+    sample_list,
+    function(x) unique(x$condition)
+  )
+)
 
+#'combined 
+combined <- merge(
+  x = sample_list[[1]],
+  y = sample_list[-1],
+  add.cell.ids = names(sample_list),
+  project = "MS_CITEseq"
+)
+combined
 
+saveRDS(
+  combined,
+  "data/processed/ms_citeseq_raw.rds"
+)
 
-
-
+sessionInfo()
+ 
 
 
 
