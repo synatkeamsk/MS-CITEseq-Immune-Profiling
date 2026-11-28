@@ -55,5 +55,26 @@ saveRDS(
   "data/processed/ms_citeseq_pca.rds"
 )
 
+#' reload the obj
+setwd("D:/Bioinformatics_Projects/MS-CITEseq-Immune-Profiling")
+combined_qc <- readRDS(
+  "data/processed/ms_citeseq_pca.rds"
+)
+
+names(combined_qc@reductions)
+
+sessionInfo()
+
+
+
+
+
+
+
+
+
+
+
+
 
 

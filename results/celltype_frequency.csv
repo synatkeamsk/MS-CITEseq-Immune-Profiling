@@ -1,0 +1,225 @@
+"Sample","CellType","Frequency"
+"Healthy_1","Activated cytotoxic CD8 T cells",14.9265905383361
+"Healthy_2","Activated cytotoxic CD8 T cells",24.9141240654678
+"Healthy_3","Activated cytotoxic CD8 T cells",17.3432371739506
+"Healthy_4","Activated cytotoxic CD8 T cells",20.5574912891986
+"MS_1","Activated cytotoxic CD8 T cells",0.509803921568628
+"MS_10","Activated cytotoxic CD8 T cells",0
+"MS_11","Activated cytotoxic CD8 T cells",0
+"MS_12","Activated cytotoxic CD8 T cells",0
+"MS_2","Activated cytotoxic CD8 T cells",0.0384098329172268
+"MS_3","Activated cytotoxic CD8 T cells",0.434467776973208
+"MS_4","Activated cytotoxic CD8 T cells",0.064878892733564
+"MS_5","Activated cytotoxic CD8 T cells",0
+"MS_6","Activated cytotoxic CD8 T cells",0
+"MS_7","Activated cytotoxic CD8 T cells",0
+"MS_8","Activated cytotoxic CD8 T cells",0
+"MS_9","Activated cytotoxic CD8 T cells",0
+"Healthy_1","Antigen presenting B cell",14.2740619902121
+"Healthy_2","Antigen presenting B cell",8.62800565770863
+"Healthy_3","Antigen presenting B cell",6.84055968215581
+"Healthy_4","Antigen presenting B cell",10.3310104529617
+"MS_1","Antigen presenting B cell",5.2156862745098
+"MS_10","Antigen presenting B cell",3.0671120558761
+"MS_11","Antigen presenting B cell",1.33995037220844
+"MS_12","Antigen presenting B cell",0.816326530612245
+"MS_2","Antigen presenting B cell",2.49663913961974
+"MS_3","Antigen presenting B cell",3.69297610427227
+"MS_4","Antigen presenting B cell",2.55190311418685
+"MS_5","Antigen presenting B cell",3.19037656903766
+"MS_6","Antigen presenting B cell",0.810221252726706
+"MS_7","Antigen presenting B cell",2.67206477732794
+"MS_8","Antigen presenting B cell",3.30275229357798
+"MS_9","Antigen presenting B cell",0.671834625322997
+"Healthy_1","CD4 Tcm",0.625339858618815
+"Healthy_2","CD4 Tcm",1.13154172560113
+"Healthy_3","CD4 Tcm",0.656417343237174
+"Healthy_4","CD4 Tcm",1.62020905923345
+"MS_1","CD4 Tcm",0.607843137254902
+"MS_10","CD4 Tcm",0.455511691466748
+"MS_11","CD4 Tcm",0.272952853598015
+"MS_12","CD4 Tcm",1.10444177671068
+"MS_2","CD4 Tcm",0.345688496255041
+"MS_3","CD4 Tcm",1.59304851556843
+"MS_4","CD4 Tcm",0.64878892733564
+"MS_5","CD4 Tcm",0.418410041841004
+"MS_6","CD4 Tcm",1.18416952321596
+"MS_7","CD4 Tcm",0.512820512820513
+"MS_8","CD4 Tcm",0.393184796854522
+"MS_9","CD4 Tcm",1.67958656330749
+"Healthy_1","CD56dim CD16+ NK cells",0
+"Healthy_2","CD56dim CD16+ NK cells",0.0202061022428773
+"Healthy_3","CD56dim CD16+ NK cells",0
+"Healthy_4","CD56dim CD16+ NK cells",0.0348432055749129
+"MS_1","CD56dim CD16+ NK cells",0.117647058823529
+"MS_10","CD56dim CD16+ NK cells",6.74157303370786
+"MS_11","CD56dim CD16+ NK cells",15.7568238213399
+"MS_12","CD56dim CD16+ NK cells",14.6218487394958
+"MS_2","CD56dim CD16+ NK cells",0
+"MS_3","CD56dim CD16+ NK cells",0.0724112961622013
+"MS_4","CD56dim CD16+ NK cells",0.064878892733564
+"MS_5","CD56dim CD16+ NK cells",10.826359832636
+"MS_6","CD56dim CD16+ NK cells",23.3717669055781
+"MS_7","CD56dim CD16+ NK cells",12.5236167341431
+"MS_8","CD56dim CD16+ NK cells",18.9515072083879
+"MS_9","CD56dim CD16+ NK cells",19.0697674418605
+"Healthy_1","FCER1A+ DC",1.54975530179445
+"Healthy_2","FCER1A+ DC",5.15255607193372
+"Healthy_3","FCER1A+ DC",4.62946968388323
+"Healthy_4","FCER1A+ DC",2.00348432055749
+"MS_1","FCER1A+ DC",3.43137254901961
+"MS_10","FCER1A+ DC",1.57910719708473
+"MS_11","FCER1A+ DC",1.38957816377171
+"MS_12","FCER1A+ DC",2.47298919567827
+"MS_2","FCER1A+ DC",3.86018820818129
+"MS_3","FCER1A+ DC",0.989621047550084
+"MS_4","FCER1A+ DC",4.95242214532872
+"MS_5","FCER1A+ DC",1.22907949790795
+"MS_6","FCER1A+ DC",1.58928014957931
+"MS_7","FCER1A+ DC",1.1336032388664
+"MS_8","FCER1A+ DC",0.73394495412844
+"MS_9","FCER1A+ DC",4.39276485788114
+"Healthy_1","Mature CD23+ B cells",2.44698205546493
+"Healthy_2","Mature CD23+ B cells",2.66720549605981
+"Healthy_3","Mature CD23+ B cells",1.36465710830886
+"Healthy_4","Mature CD23+ B cells",2.64808362369338
+"MS_1","Mature CD23+ B cells",26.1960784313725
+"MS_10","Mature CD23+ B cells",0.455511691466748
+"MS_11","Mature CD23+ B cells",0.148883374689826
+"MS_12","Mature CD23+ B cells",0.336134453781513
+"MS_2","Mature CD23+ B cells",24.889571730363
+"MS_3","Mature CD23+ B cells",22.7371469949312
+"MS_4","Mature CD23+ B cells",25.0865051903114
+"MS_5","Mature CD23+ B cells",0.523012552301255
+"MS_6","Mature CD23+ B cells",0.15581177937052
+"MS_7","Mature CD23+ B cells",0.350877192982456
+"MS_8","Mature CD23+ B cells",0.73394495412844
+"MS_9","Mature CD23+ B cells",0.155038759689922
+"Healthy_1","Megarkaryocyte",1.22349102773246
+"Healthy_2","Megarkaryocyte",1.13154172560113
+"Healthy_3","Megarkaryocyte",0.60459492140266
+"Healthy_4","Megarkaryocyte",0.365853658536585
+"MS_1","Megarkaryocyte",1.2156862745098
+"MS_10","Megarkaryocyte",0.182204676586699
+"MS_11","Megarkaryocyte",1.26550868486352
+"MS_12","Megarkaryocyte",0.576230492196879
+"MS_2","Megarkaryocyte",2.49663913961974
+"MS_3","Megarkaryocyte",0.868935553946416
+"MS_4","Megarkaryocyte",1.23269896193772
+"MS_5","Megarkaryocyte",0.28765690376569
+"MS_6","Megarkaryocyte",1.58928014957931
+"MS_7","Megarkaryocyte",0.566801619433198
+"MS_8","Megarkaryocyte",0.157273918741809
+"MS_9","Megarkaryocyte",2.27390180878553
+"Healthy_1","Naive B",1.0331702011963
+"Healthy_2","Naive B",0.404122044857547
+"Healthy_3","Naive B",0.449127655899119
+"Healthy_4","Naive B",0.766550522648084
+"MS_1","Naive B",0.882352941176471
+"MS_10","Naive B",25.5086547221379
+"MS_11","Naive B",25.3349875930521
+"MS_12","Naive B",13.7094837935174
+"MS_2","Naive B",0.633762243134242
+"MS_3","Naive B",0.603427468018344
+"MS_4","Naive B",0.735294117647059
+"MS_5","Naive B",23.8493723849372
+"MS_6","Naive B",10.1277656590838
+"MS_7","Naive B",24.1025641025641
+"MS_8","Naive B",20.0786369593709
+"MS_9","Naive B",11.8604651162791
+"Healthy_1","NK",38.0641653072322
+"Healthy_2","NK",20.105071731663
+"Healthy_3","NK",16.0994990499223
+"Healthy_4","NK",12.8571428571429
+"MS_1","NK",11.6470588235294
+"MS_10","NK",0
+"MS_11","NK",0.0248138957816377
+"MS_12","NK",0.120048019207683
+"MS_2","NK",16.7082773189937
+"MS_3","NK",4.89983104030896
+"MS_4","NK",17.409169550173
+"MS_5","NK",0.0784518828451883
+"MS_6","NK",0.311623558741041
+"MS_7","NK",0.134952766531714
+"MS_8","NK",0.760157273918742
+"MS_9","NK",1.3953488372093
+"Healthy_1","Recently activated CD4",19.7117998912452
+"Healthy_2","Recently activated CD4",28.9351384118004
+"Healthy_3","Recently activated CD4",40.3005700466402
+"Healthy_4","Recently activated CD4",31.602787456446
+"MS_1","Recently activated CD4",0.215686274509804
+"MS_10","Recently activated CD4",0
+"MS_11","Recently activated CD4",0
+"MS_12","Recently activated CD4",0
+"MS_2","Recently activated CD4",0.0768196658344536
+"MS_3","Recently activated CD4",0.289645184648805
+"MS_4","Recently activated CD4",0.0865051903114187
+"MS_5","Recently activated CD4",0
+"MS_6","Recently activated CD4",0
+"MS_7","Recently activated CD4",0
+"MS_8","Recently activated CD4",0
+"MS_9","Recently activated CD4",0
+"Healthy_1","Stem-like CD4",5.00271886895052
+"Healthy_2","Stem-like CD4",4.97070115174783
+"Healthy_3","Stem-like CD4",10.1917429607877
+"Healthy_4","Stem-like CD4",13.3449477351916
+"MS_1","Stem-like CD4",42.7058823529412
+"MS_10","Stem-like CD4",0.0607348921955664
+"MS_11","Stem-like CD4",0.0248138957816377
+"MS_12","Stem-like CD4",0.168067226890756
+"MS_2","Stem-like CD4",38.9091607451508
+"MS_3","Stem-like CD4",53.1740284817765
+"MS_4","Stem-like CD4",38.4299307958478
+"MS_5","Stem-like CD4",0.130753138075314
+"MS_6","Stem-like CD4",0.529760049859769
+"MS_7","Stem-like CD4",0.269905533063428
+"MS_8","Stem-like CD4",0.0524246395806029
+"MS_9","Stem-like CD4",0.41343669250646
+"Healthy_1","Stem-like CD8",0.0271886895051658
+"Healthy_2","Stem-like CD8",0.0202061022428773
+"Healthy_3","Stem-like CD8",0.120918984280532
+"Healthy_4","Stem-like CD8",0.470383275261324
+"MS_1","Stem-like CD8",0
+"MS_10","Stem-like CD8",25.0531430306711
+"MS_11","Stem-like CD8",14.9627791563275
+"MS_12","Stem-like CD8",42.9771908763505
+"MS_2","Stem-like CD8",0
+"MS_3","Stem-like CD8",0.0241370987207338
+"MS_4","Stem-like CD8",0.0216262975778547
+"MS_5","Stem-like CD8",21.652719665272
+"MS_6","Stem-like CD8",40.7603614833281
+"MS_7","Stem-like CD8",44.9392712550607
+"MS_8","Stem-like CD8",31.7693315858453
+"MS_9","Stem-like CD8",39.6124031007752
+"Healthy_1","TCL1A+ Naive B",0.516585100598151
+"Healthy_2","TCL1A+ Naive B",0.363709840371792
+"Healthy_3","TCL1A+ Naive B",0.345482812230092
+"Healthy_4","TCL1A+ Naive B",0.54006968641115
+"MS_1","TCL1A+ Naive B",0.450980392156863
+"MS_10","TCL1A+ Naive B",0.455511691466748
+"MS_11","TCL1A+ Naive B",0.347394540942928
+"MS_12","TCL1A+ Naive B",0.384153661464586
+"MS_2","TCL1A+ Naive B",0.307278663337814
+"MS_3","TCL1A+ Naive B",0.603427468018344
+"MS_4","TCL1A+ Naive B",0.302768166089965
+"MS_5","TCL1A+ Naive B",0.810669456066946
+"MS_6","TCL1A+ Naive B",0.0934870676223123
+"MS_7","TCL1A+ Naive B",0.701754385964912
+"MS_8","TCL1A+ Naive B",0.838794233289646
+"MS_9","TCL1A+ Naive B",0.258397932816538
+"Healthy_1","TfH",0.598151169113649
+"Healthy_2","TfH",1.55586987270156
+"Healthy_3","TfH",1.05372257730178
+"Healthy_4","TfH",2.85714285714286
+"MS_1","TfH",6.80392156862745
+"MS_10","TfH",36.4409353173398
+"MS_11","TfH",39.1315136476427
+"MS_12","TfH",22.7130852340936
+"MS_2","TfH",9.23756481659305
+"MS_3","TfH",10.0168959691045
+"MS_4","TfH",8.41262975778547
+"MS_5","TfH",37.0031380753138
+"MS_6","TfH",19.4764724213151
+"MS_7","TfH",12.0917678812416
+"MS_8","TfH",22.2280471821756
+"MS_9","TfH",18.2170542635659
